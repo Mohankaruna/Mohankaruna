@@ -77,21 +77,17 @@ Check out my repositories to explore my work!
 
 ---
 
-## 🏆 Certifications & Achievements
+## 🏅 Microsoft Azure Certifications
 
-I continuously work on improving my technical knowledge through learning, certifications, and practical experience.
+- **AZ-900:** Microsoft Azure Fundamentals
+- **DP-900:** Microsoft Azure Data Fundamentals
+- **DP-700:** Microsoft Fabric Data Engineer Associate
 
-Check out my repositories and LinkedIn profile for updates on my learning journey and achievements.
+![AZ-900](https://img.shields.io/badge/AZ--900-Azure%20Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 
----
+![DP-900](https://img.shields.io/badge/DP--900-Data%20Fundamentals-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
-
----
+![DP-700](https://img.shields.io/badge/DP--700-Fabric%20Data%20Engineer-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 
 ## 🤝 Let's Connect!
 
